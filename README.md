@@ -21,6 +21,7 @@ code doc for leetcode
 ## Math
 |  |
 | ------- |
+| [0002-add-two-numbers](https://github.com/sadik202602/LEETCODES/tree/master/0002-add-two-numbers) |
 | [0009-palindrome-number](https://github.com/sadik202602/LEETCODES/tree/master/0009-palindrome-number) |
 ## Sorting
 |  |
@@ -62,10 +63,12 @@ code doc for leetcode
 ## Linked List
 |  |
 | ------- |
+| [0002-add-two-numbers](https://github.com/sadik202602/LEETCODES/tree/master/0002-add-two-numbers) |
 | [0206-reverse-linked-list](https://github.com/sadik202602/LEETCODES/tree/master/0206-reverse-linked-list) |
 ## Recursion
 |  |
 | ------- |
+| [0002-add-two-numbers](https://github.com/sadik202602/LEETCODES/tree/master/0002-add-two-numbers) |
 | [0206-reverse-linked-list](https://github.com/sadik202602/LEETCODES/tree/master/0206-reverse-linked-list) |
 ## Trie
 |  |
